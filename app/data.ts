@@ -1,346 +1,98 @@
-// export const resumeLink = `https://docs.google.com/document/d/11PICqkHzOi2qBUgppsHzy-E9DbtWdbAmzD4Cdx0Q7XE/view`;
-// export const resumeLink = `https://drive.google.com/file/d/1el5X7jVAJYb7PpWxyuGW7vlKwAEYRSeo/view?usp=sharing`;
-// export const resumeLink = `/resume.pdf`;
-
-export const resumeLink = `https://docs.google.com/document/d/11PICqkHzOi2qBUgppsHzy-E9DbtWdbAmzD4Cdx0Q7XE/export?format=pdf`;
-
-export const skillTypes = [
-  "Language",
-  "Frontend",
-  "Backend",
-  "Database",
-  "Generative AI",
-  "Tools",
-];
-
-export const skills = [
-  // === Core Languages ===
-  {
-    name: "TypeScript",
-    type: "Language",
-    logo: "/typescript.svg",
-  },
-  {
-    name: "JavaScript",
-    type: "Language",
-    logo: "/javascript.svg",
-  },
-
-  // === Frontend (Primary Strength) ===
-  {
-    name: "Next.js",
-    type: "Frontend",
-    logo: "/nextjs_icon_dark.svg",
-  },
-  {
-    name: "React.js",
-    type: "Frontend",
-    logo: "/react_light.svg",
-  },
-  {
-    name: "Tailwind CSS",
-    type: "Frontend",
-    logo: "/tailwindcss.svg",
-  },
-  {
-    name: "Shadcn/ui",
-    type: "Frontend",
-    logo: "/shadcn-ui.svg",
-  },
-
-  // === Backend ===
-  {
-    name: "Node.js",
-    type: "Backend",
-    logo: "/nodejs.svg",
-  },
-  {
-    name: "Express.js",
-    type: "Backend",
-    logo: "/expressjs.svg",
-  },
-  {
-    name: "Drizzle ORM",
-    type: "Backend",
-    logo: "/drizzle-orm_light.svg",
-  },
-
-  // === Databases ===
-  {
-    name: "NeonDB (PostgreSQL)",
-    type: "Database",
-    logo: "/neon.svg",
-  },
-  {
-    name: "MongoDB",
-    type: "Database",
-    logo: "/mongodb-icon-light.svg",
-  },
-
-  // === Generative AI ===
-  {
-    name: "Vercel AI SDK",
-    type: "Generative AI",
-    logo: "/vercel.svg",
-  },
-  {
-    name: "LangChain.js",
-    type: "Generative AI",
-    logo: "/langchain.svg",
-  },
-  {
-    name: "Google Gemini API",
-    type: "Generative AI",
-    logo: "/gemini.svg",
-  },
-  // === Frontend / Data Fetching ===
-  {
-    name: "Redux Toolkit",
-    type: "Frontend",
-    logo: "/redux.svg",
-  },
-  {
-    name: "TanStack (React) Query",
-    type: "Tools",
-    logo: "/reactquery.svg",
-  },
-  {
-    name: "Mongoose",
-    type: "Backend",
-    logo: "/mongoose.svg",
-  },
-  {
-    name: "Supabase",
-    type: "Backend",
-    logo: "/supabase.svg",
-  },
-  {
-    name: "Appwrite",
-    type: "Backend",
-    logo: "/appwrite.svg",
-  },
-
-  // === Databases / Vector DBs ===
-  {
-    name: "PineconeDB",
-    type: "Database",
-    logo: "/pinecone.svg",
-  },
-  {
-    name: "AstraDB",
-    type: "Database",
-    logo: "/astradb.svg",
-  },
-  // === Tools & DevOps ===
-  {
-    name: "Git",
-    type: "Tools",
-    logo: "/git.svg",
-  },
-  {
-    name: "GitHub",
-    type: "Tools",
-    logo: "/github_light.svg",
-  },
-  {
-    name: "Docker",
-    type: "Tools",
-    logo: "/docker.svg",
-  },
-  {
-    name: "Vercel",
-    type: "Tools",
-    logo: "/vercel.svg",
-  },
-  {
-    name: "AWS (S3)",
-    type: "Tools",
-    logo: "/aws_light.svg",
-  },
-  {
-    name: "DigitalOcean",
-    type: "Tools",
-    logo: "/digitalocean.svg",
-  },
-  {
-    name: "Cloudinary",
-    type: "Tools",
-    logo: "/cloudinary.svg",
-  },
-  {
-    name: "Postman",
-    type: "Tools",
-    logo: "/postman.svg",
-  },
-  {
-    name: "Clerk",
-    type: "Tools",
-    logo: "/clerk-icon-light.svg",
-  },
-  {
-    name: "Razorpay",
-    type: "Tools",
-    logo: "/razorpay.svg",
-  },
-  // === Additional Languages ===
-  {
-    name: "Python",
-    type: "Language",
-    logo: "/python.svg",
-  },
-  {
-    name: "SQL",
-    type: "Language",
-    logo: "/sql.svg",
-  },
-  {
-    name: "C",
-    type: "Language",
-    logo: "/c.svg",
-  },
-  {
-    name: "C++",
-    type: "Language",
-    logo: "/c-plusplus.svg",
-  },
-  {
-    name: "Java",
-    type: "Language",
-    logo: "/java.svg",
-  },
-];
+export const siteUrl = "https://akilkhatri.me";
+export const github = "https://github.com/akilkhatri104";
+export const resumeLink =
+  "https://docs.google.com/document/d/11PICqkHzOi2qBUgppsHzy-E9DbtWdbAmzD4Cdx0Q7XE/export?format=pdf";
 
 export const contact = [
+  { name: "Email", url: "mailto:akilkhatri.work@gmail.com" },
+  { name: "GitHub", url: github },
   {
-    name: "Email",
-    url: "mailto:akilkhatri.work@gmail.com",
-    logo: "/email.svg",
+    name: "LinkedIn",
+    url: "https://www.linkedin.com/in/akil-khatri-70a445319",
   },
-  {
-    name: "Whatsapp",
-    url: "https://wa.me/919662822709?text=Hi",
-    logo: "/whatsapp.svg",
-  },
-  {
-    name: "Github",
-    url: "http://github.com/akilkhatri104",
-    logo: "/github_light.svg",
-  },
-  {
-    name: "Fiverr",
-    url: "https://www.fiverr.com/s/38QYmlL",
-    logo: "/fiverr.svg",
-  },
-  {
-    name: "Linkedin",
-    url: "http://linkedin.com/in/akil-khatri",
-    logo: "/linkedin.svg",
-  },
-  {
-    name: "LeetCode",
-    url: "https://leetcode.com/u/akilkhatri/",
-    logo: "/leetcode.svg",
-  },
-];
+  { name: "X", url: "https://x.com/AkilKhatri61892" },
+  { name: "WhatsApp", url: "https://wa.me/919662822709?text=Hi" },
+  { name: "Fiverr", url: "https://www.fiverr.com/s/38QYmlL" },
+  { name: "LeetCode", url: "https://leetcode.com/u/akilkhatri/" },
+] as const;
 
 export const contactRedirects = [
-  {
-    name: "Email",
-    url: "mailto:akilkhatri.work@gmail.com",
-  },
-  {
-    name: "Github",
-    url: "http://github.com/akilkhatri104",
-  },
-  {
-    name: "Fiverr",
-    url: "https://www.fiverr.com/s/38QYmlL",
-  },
-  {
-    name: "Linkedin",
-    url: "http://linkedin.com/in/akil-khatri",
-  },
-  {
-    name: "LeetCode",
-    url: "https://leetcode.com/u/akilkhatri/",
-  },
-  {
-    name: "Insta",
-    url: "https://www.instagram.com/akilthekhatri/",
-  },
-  {
-    name: "Twitter",
-    url: "https://x.com/AkilKhatri61892?s=20",
-  },
-  {
-    name: "Call",
-    url: "tel:9662822709",
-  },
-  {
-    name: "Whatsapp",
-    url: "https://wa.me/919662822709?text=Hi",
-  },
+  ...contact,
+  { name: "Insta", url: "https://www.instagram.com/akilthekhatri/" },
+  { name: "Twitter", url: "https://x.com/AkilKhatri61892" },
+  { name: "Call", url: "tel:9662822709" },
 ];
 
 export const projects = [
   {
-    title: "ChatPDF - AI SaaS Platform",
+    title: "ChatPDF",
+    repo: "chatpdf-saas",
     description:
-      "A production-ready AI SaaS that enables conversational search and Q&A over uploaded PDF documents using modern LLM and vector database tooling.",
-    highlights: [
-      "PDF upload, vector embedding & semantic search",
-      "Chat-style interface with LLM-powered answers",
-      "Authentication, payments & cloud deployment",
-    ],
+      "Upload a PDF and ask questions about it. ChatPDF finds relevant passages with vector search and streams an answer in the chat.",
     techStack: [
-      "Next.js (App Router)",
-      "React",
+      "Next.js",
       "TypeScript",
-      "Tailwind CSS",
-      "LangChain.js",
-      "PineconeDB",
-      "NeonDB (PostgreSQL)",
+      "LangChain",
+      "Pinecone",
+      "Neon",
       "Drizzle ORM",
-      "AWS S3",
+      "Cloudinary",
       "Clerk",
       "Razorpay",
-      "TanStack Query",
     ],
-    links: {
-      github: "https://github.com/akilkhatri104/chatpdf-saas",
-      live: "https://chatpdf-saas.akilkhatri.me",
-    },
+    live: "https://chatpdf-saas.akilkhatri.me",
   },
   {
-    title: "VideoTube – Video Sharing Backend API",
+    title: "VideoTube",
+    repo: "videotube-javascript-backend",
     description:
-      "A scalable backend API inspired by YouTube, implementing authentication, video management, and social features using Node.js and MongoDB.",
-    highlights: [
-      "JWT-based authentication & authorization",
-      "Video upload, likes, comments & playlists",
-      "Secure media handling and cloud storage",
-    ],
+      "A video-sharing API for publishing videos, following channels, and managing playlists. It handles authentication, media uploads, comments, and watch history.",
     techStack: [
       "Node.js",
-      "Express.js",
+      "Express",
       "MongoDB",
       "Mongoose",
       "JWT",
-      "Bcrypt",
       "Cloudinary",
       "Multer",
     ],
-    links: {
-      github: "https://github.com/akilkhatri104/videotube-javascript-backend",
-    },
+  },
+  {
+    title: "AI Notes",
+    repo: "ai-note-taking-app",
+    description:
+      "A rich-text notebook with AI summaries. Writers can search across their notes with Fuse.js and keep their work in a private Supabase account.",
+    techStack: ["Next.js", "Supabase", "Prisma", "Fuse.js"],
+  },
+  {
+    title: "React Blog",
+    repo: "reactblog",
+    description:
+      "A blogging app where authors can sign in, write and edit rich-text posts with TinyMCE, and publish through Appwrite.",
+    techStack: ["React", "Appwrite", "TinyMCE", "Tailwind CSS"],
+    live: "https://reactblog-six.vercel.app",
+  },
+  {
+    title: "WWE GPT",
+    repo: "nextjs-rag-wwegpt",
+    description:
+      "A wrestling Q&A chatbot. It retrieves material from a collection of WWE articles in Astra DB and uses Gemini to answer fans’ questions.",
+    techStack: ["Next.js", "Google Gemini", "Astra DB"],
+    live: "https://wwegpt.vercel.app",
+  },
+  {
+    title: "Ecommerce Chat Helper",
+    repo: "ecommerce-chat-helper",
+    description:
+      "A conversational shopping assistant that helps customers explore a product catalog and narrow their choices by category or budget.",
+    techStack: ["React", "TypeScript", "Express", "LangGraph", "MongoDB"],
+    live: "https://ecommerce-chat-helper.vercel.app",
   },
 ];
 
-export const education = [
-  {
-    instituteName: "Parul University, Vadodara",
-    course: "B.Tech - Artificial Inteligence",
-    cgpa: "8.27",
-    time: "Sept 2023 - Present",
-  },
-];
+export const education = {
+  course: "B.Tech in Artificial Intelligence",
+  institute: "Parul University, Vadodara",
+  time: "September 2023 – present",
+  cgpa: "8.27",
+};
